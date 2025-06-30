@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="myScreen"></div>
+    <script>
+        for(let i =1; i <=5 ; i++){
+            let table =document.getElementById('myScreen');
+            table.innerHTML += `${i} Multiplication table`
+            for(let a=1; a<= 12; a++){
+                table.innerHTML += `<p> ${i} * ${a} = ${i * a} </p>`
+            }
+         }
+
+// while-loop
+// initialization
+// while(condition){
+    // code to execute
+    // increment/decrement
+// }
+
+// do-while loop
+// initialization
+// do {
+    // code to execute
+    // increment/decrement
+// } 
+// while(condition);
+
+// let index =1
+// while(index <= 5){
+//     console.log(`Number ${index}`);
+//     index++;
+// }
+// let number = 40;
+// do{
+//     console.log(`${number}`)
+//     number--;
+// }
+// while( number >=20);
+
+
+// ASSIGNMENT
+
+// for(let i =1; i <=5 ; i++){
+        //     let table =document.getElementById('myScreen');
+        //     table.innerHTML += `${i} Multiplication table`
+        //     for(let a=1; a<= 12; a++){
+        //         table.innerHTML += `<p> ${i} * ${a} = ${i * a} </p>`
+        //     }
+        // }
+
+    let f =prompt("Multiplication table ");
+    console.log(Number(f));
+    for(let f = (''); f <= (''); f++){
+        let table =document.getElementById('myScreen');
+        table.innerHTML += `<h2> ${f} Multiplication table </h2>`;
+        // let a =prompt(" table ");
+        // console.log(Number(a));
+        // for(let a=(''); a<= (''); a++){
+        //     table.innerHTML += `<p> ${f} * ${a} = ${f * a} </p>`;
+        // }
+    }
+    
+
+    // }
+
+
+    //  if(i + a ==i +a){
+        //     myScreen.innerHTML = `Addition table of ${num.value} and ${numb.value}`
+        // }
+        // else if(i - a == i - a){
+        //     myScreen.innerHTML = `Subtraction table of ${num.value} and ${numb.value}`
+        // }
+        // else if(i / a == i / a){
+        //     myScreen.innerHTML = `Division table of ${num.value} and ${numb.value}`
+        // }
+        // else if(i + a == i +a){
+        //     myScreen.innerHTML = `Addition table of ${num.value} and ${numb.value}`
+        // }
+        // else if(i * a == i *a){
+        //     myScreen.innerHTML = `Multiplication table of ${num.value} and ${numb.value}`
+        // }
+        // else if(i - a == i - a){
+        //     myScreen.innerHTML = `Subtraction table of ${num.value} and ${numb.value}`
+        // }
+        // else{
+        //     myScreen.innerHTML = `Invalid selection`
+        // }
+
+    
+
+
+    </script>
+</body>
+</html>

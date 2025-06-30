@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // string method
+        let word ='university'
+        console.log(word);
+        
+        // changing cases
+        console.log(word.toUpperCase());
+
+        let fruit ="APPLE"
+        console.log(word.toLowerCase());
+
+        // modifying & replacing
+        let name ='Lola    ' //4 SPACE MAKE THE LENGTH 8
+        console.log(name.replace("L","B"));
+        console.log(name.replaceAll("Lola","Yola"));
+        console.log(name.repeat(3));
+        console.log(name.length); // 8
+        console.log(name.trim().length); //4
+
+        //searching in a string
+        let sentence = "I am a student at the university of lagos"
+        console.log(sentence.indexOf("a"));
+        console.log(sentence.lastIndexOf("a"));
+        console.log(sentence.includes("student")); //you can check anywhere in the sentences
+        console.log(sentence.startsWith("i"))  //you can only check the start of the sentences
+        console.log(sentence.endsWith("s"))    //you can only check the end of the sentences
+
+        //working with a string
+        let school = "university of lagos"
+        console.log(school.charAt(0)); //to check the index
+        console.log(school)
+
+        // assignment
+        let club = " madrid fc "
+        console.log(club.substring(4)) // to check the index from 4 to the end
+        console.log(club.substring(0, 6)); // to check the index from 0 to 6
+        console.log(club.slice(0, 6)); // to check the index from 0 to 6
+        console.log(club.slice(-2)); // to check the last 2 index
+        console.log(club.split(" ")); // to split the string into an array
+        console.log(club.trim('')); // to remove any space at the start and end of the string
+        console.log(club.trimStart()); // to remove any space at the start of the string
+        console.log(club.trimEnd()); // to remove any space at the end of the string
+        console.log(club.strike('')); // to add a strike through the string
+        console.log(club.bold("")); // to make the string bold
+        console.log(club.italics('fc')); // to make the string italic
+        console.log(club.fontcolor("red")); // to change the color of the string
+        console.log(club.fontsize("20px")); // to change the size of the string
+        console.log(club.link("https://www.madridfc.com")); // to add a link to the string
+        console.log(club.anchor("madrid")); // to add an anchor to the string
+        console.log(club.padEnd()); 
+        console.log(club.padStart()); // to add padding to the start of the string
+        console.log(club.padEnd(20, " ")); // to add padding to the end of the string
+        console.log(club.padStart(20, " ")); // to add padding to the start of the string
+        console.log(club.concat(" is a football club", " in Spain")); // to concatenate the string with another string
+        console.log(club.match(/mad/)); // to match a string with a regular expression
+        console.log(club.search(/madrid/)); // to search for a string with a regular expression
+
+
+        
+        //Array
+        let fruits = ["apple","mango","watermelon", "pineapple", "orange"]
+        console.log(fruits);
+        console.log(fruits.length);
+        console.log([2]);
+
+        //array methods
+        fruits.pop() // delete last element
+        console.log(fruits); //new array
+
+        fruits.push("banana")  //add to the last element
+        console.log(fruits)
+        
+        fruits.shift()     //delete element from start(begining)
+        console.log(fruits);
+
+        fruits.unshift("grape") //add element from the start(begining)
+        console.log(fruits);
+
+        console.log(fruits.includes("grape"));
+        console.log(fruits.includes("apple"));
+        let fruits2 =["watermelon", "pineapple", "apple"]
+        let allfruits = fruits.concat(fruits2)
+        console.log(allfruits);
+        
+// array methods what is array? array is a collection of items that can be of different data types 
+        fruits.splice(2, 1, "kiwi", "pear") //delete element from index 2 and add kiwi and pear
+        console.log(fruits);
+
+        fruits.splice(2, 0, "kiwi", "pear") //add element from index 2 without deleting any element
+        console.log(fruits);
+
+        let newFruits = fruits.slice(1, 3) //copy elements from index 1 to index 3
+        console.log(newFruits);                        // or
+        console.log(fruits.slice(1, 3)); //copy elements from index 1 to index 3
+
+        let joinedFruits = fruits.join(", ") //join all elements with a comma(using any seperator)
+        console.log(joinedFruits);
+        
+        let sortedFruits = fruits.sort() //sort the elements in ascending order
+        console.log(sortedFruits);
+
+        let reversedFruits = fruits.reverse() //reverse the order of the elements
+        console.log(reversedFruits);
+        // class02-06-2025
+        let car1 ='venza'
+        let car2 = 'toyota'
+        let car3 = 'benz'
+        let car4 = 'honda'
+        let car5 = 'lexus'
+        let cars = [car1, car2, car3, car4, car5] //array of cars
+        console.log(cars.copyWithin)
+    </script>
+</body>
+</html>

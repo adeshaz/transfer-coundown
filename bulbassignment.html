@@ -1,0 +1,55 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       
+        #backgroundimage{
+             height: 300px; 
+            width: 200px;
+        
+        }
+    </style>
+</head>
+<body>
+    <h1 id="title"> BULB</h1>
+    <p id="backgroundimage"></p>
+    <p id="warning" style="display: none;"><img src="./multimedia/12321081-light-bulb.jpg" alt=""></p>
+    <div id="myScreen"></div>
+
+    <button onclick="changeBackgroundimage()">Change Background Image</button>
+    <script>
+        let backgroundimage = document.getElementById('backgroundimage')
+        let title = document.getElementById("title")
+        let warning = document.getElementById("warning")
+        backgroundimage.style.backgroundImage = 'url(./multimedia/light-bulb-1.jpg)'
+        backgroundimage.style.backgroundSize = 'contain';
+        backgroundimage.style.backgroundRepeat = 'no-repeat';
+
+        function changeBackgroundimage(){
+            console.log(backgroundimage);
+            
+            if( backgroundimage.style.backgroundImage == 'url(./multimedia/light-bulb-1.jpg)'){
+                 backgroundimage.style.backgroundImage = 'url(./multimedia/12321081-light-bulb.jpg)'
+                 warning.style.display ="block";
+                backgroundimage.style.backgroundSize == 'contain'
+                backgroundimage.style.backgroundRepeat == 'no-repeat';
+                backgroundimage.style.height = '350px';
+                backgroundimage.style.width = '200px';                                          
+            }
+            
+            else{
+                title. innerHTML ='on and off bulb'
+                backgroundimage.style.backgroundImage = 'url(./multimedia/light-bulb-1.jpg)'
+                backgroundimage.style.backgroundSize = 'contain'
+                backgroundimage.style.height = '360px';
+                backgroundimage.style.width = '300px';
+                backgroundimage.style.backgroundPosition = 'center';
+            }
+        }
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <style>  
+        body {  
+            display: flex;  
+            justify-content: center;  
+            align-items: center;  
+            height: 100vh;  
+            background-color: #f8f9fa; /* Light background color */  
+            margin: 0;  
+        }  
+
+        .marquee {  
+            overflow: hidden; /* Prevent overflow */  
+            white-space: nowrap; /* Keep text in a single line */  
+            box-sizing: border-box; /* Include padding in width */  
+            width: 100%; /* Width of the container */  
+        }  
+
+        .marquee p {  
+            display: inline-block;  
+            animation: marquee 10s linear infinite;  
+            margin: 0; /* Remove default margin */  
+            padding-left: 100%; /* Start text off-screen */  
+        }  
+
+        @keyframes marquee {  
+            0% {  
+                transform: translateX(0); /* Start position */  
+            }  
+            100% {  
+                transform: translateX(-100%); /* End position */  
+            }  
+        }  
+    </style>  
+</head>  
+<body>  
+
+<div class="marquee">  
+    <p>Your rolling text sentence goes here. This text will continuously scroll from right to left!</p>  
+</div>  
+
+</body>  
+</html>  
+

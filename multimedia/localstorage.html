@@ -1,0 +1,103 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       // what is localStorage? // Local Storage is a web storage that allows you to store data in the browser persistently,
+       //  even after the browser is closed. It is part of the Web Storage API and provides a way to store key-value pairs in a web application.
+        // Local Storage is accessible only within the same origin (protocol, domain, and port) and can store data as strings. 
+        // It is useful for saving user preferences, session data, or any other information that needs to persist across page reloads.
+      // to save item- localStorage.setItem('key', 'value');
+       // to retrieve item or get item - localStorage.getItem('key');
+         // to remove item - localStorage.removeItem('key');
+         // to clear all items - localStorage.clear();
+        // to check if an item exists - localStorage.getItem('key') !== null;
+        // to get the length of items - localStorage.length;
+        // to get all keys - Object.keys(localStorage);
+        // to get all values - Object.values(localStorage);
+        // to iterate through all items - for (let i = 0; i < localStorage.length; i++) { let key = localStorage.key(i); let value = localStorage.getItem(key); console.log(`${key}: ${value}`); }
+        // Local Storage is synchronous, meaning that it blocks the main thread while reading or writing data.
+        // It has a storage limit of about 5-10 MB per origin, depending on the browser.
+
+        //To convert a JavaScript object to a string for storage, you can use JSON.stringify() 
+        // and to convert it back to an object, you can use JSON.parse().
+
+        // Local Storage Example
+        // Storing a JavaScript object as a JSON string in localStorage
+        let jsObject = {name: "Tolu",age:16}
+        console.log(jsObject);
+        console.log(jsObject.name);
+
+        let jsonStr = JSON.stringify(jsObject);
+        console.log(jsonStr);
+
+        localStorage.setItem('jsonStr', jsonStr);
+
+        let fetchedItem = localStorage.getItem('jsonStr');
+        console.log(fetchedItem);
+        console.log(fetchedItem.name);
+
+        let convertedItem = JSON.parse(fetchedItem);
+        console.log(convertedItem);
+        console.log(convertedItem.name);
+        console.log(convertedItem.age);
+
+       // ARRAY 
+        // Storing an array in localStorage
+
+        // Arrays can also be stored in localStorage as JSON strings.
+        // You can convert an array to a JSON string using JSON.stringify() and retrieve it using localStorage.getItem().
+        // After retrieving the JSON string, you can convert it back to an array using JSON.parse().
+
+        let jsArray = [1, 2, 3, 4, 5];
+        console.log(jsArray);
+        console.log(jsArray[0]); // Accessing the first element of the array
+        console.log(jsArray[1]); // Accessing the second element of the array
+        console.log(typeof jsArray); // Checking the type of jsArray
+        console.log(jsArray.length); // Getting the length of the array
+
+        let jsonArrayStr = JSON.stringify(jsArray);
+        console.log(jsonArrayStr); // Converting the array to a JSON string
+        console.log(typeof jsonArrayStr); // Checking the type of 
+        // jsonArrayStr (should be a string)
+        localStorage.setItem('jsonArrayStr', jsonArrayStr); // Storing the JSON string in localStorage
+
+        let retrievedArrayItem = localStorage.getItem('jsonArrayStr'); // Retrieving the JSON string from localStorage
+        console.log(retrievedArrayItem); // Displaying the retrieved JSON string
+
+        let convertedArrayItem = JSON.parse(retrievedArrayItem); // Converting the JSON string back to an array
+        console.log(convertedArrayItem); // Displaying the converted array
+
+         localStorage.removeItem('jsonArrayStr'); // Removing the item from localStorage
+        // localStorage.clear(); // Clearing all items from localStorage
+
+       // array of objects
+        // Storing an array of objects in localStorage
+        let allTodos = [
+            {id: 1, task: "Eat", completed: false},
+            {id: 2, task: "Sleep", completed: true},
+        ]
+        console.log(allTodos);
+        let convertedTodos = JSON.stringify(allTodos); // Converting the array of objects to a JSON string
+        localStorage.setItem("allTodos", convertedTodos); // Storing the JSON string in localStorage
+
+        let retrievedTodos = localStorage.getItem("allTodos"); // Retrieving the JSON string from localStorage
+        console.log(retrievedTodos); // Displaying the retrieved JSON string
+
+        let convTodos = JSON.parse(retrievedTodos)
+        console.log(convTodos); // Converting the JSON string back to an array of objects
+
+        allTodos =JSON.parse(localStorage.getItem("allTodos")); // Retrieving and parsing the array of objects from localStorage
+
+        console.log(convTodos[0].task); // Accessing the task of the first object in the array
+        console.log(convTodos[1].completed); // Accessing the completed status of the second object in the array
+
+       // assignment:
+        // create a book application  that allows the title,author and date of the books and also edit,delete and view the books.
+
+</script>
+</body>
+</html>

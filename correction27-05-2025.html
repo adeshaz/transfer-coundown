@@ -1,0 +1,70 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <label for="">columns</label>
+    <input type="text" id="columns">
+    <label for="">Rows</label>
+    <input type="text" id="rows">
+    <select name="" id="operators">
+        <option value="add">Addition</option>
+        <option value="subtract">Subtraction</option>
+        <option value="multiply">Multiplication</option>
+        <option value="divide">Division</option>
+    </select>
+    <button onclick="makeMeTable()">Make me a table</button>
+    <div id="myScreen"></div>
+    <script>
+        function makeMeTable() {
+            let columns = document.getElementById('columns').value;
+            let rows = document.getElementById('rows').value;
+            let operator = document.getElementById('operators').value;
+            let myScreen = document.getElementById('myScreen');
+
+            myScreen.innerHTML = ''; // Clear previous content
+            if (operator == "multiply") {
+                for (let i = 1; i <= columns; i++) {
+                    myScreen.innerHTML += `<p>${i} Multiplication Table</p>`
+                    for (let a = 1; a <= rows; a++) {
+                        myScreen.innerHTML += `<p>${i} * ${a} = ${i * a}</p>`;
+                    }
+                }
+            }
+            else if (operator == "add") {
+                for (let i = 1; i <= columns; i++) {
+                    myScreen.innerHTML += `<p>${i} Addition Table</p>`
+                    for (let a = 1; a <= rows; a++) {
+                        myScreen.innerHTML += `<p>${i} + ${a} = ${i + a}</p>`;
+                    }
+                }
+            }
+
+            else if (operator == "subtract") {
+                for (let i = 1; i <= columns; i++) {
+                    myScreen.innerHTML += `<p>${i} Subtraction Table</p>`
+                    for (let a = 1; a <= rows; a++) {
+                        myScreen.innerHTML += `<p>${i} - ${a} = ${i - a}</p>`;
+                    }
+                }
+            }
+            else if (operator == "divide") {
+                for (let i = 1; i <= columns; i++) {
+                    myScreen.innerHTML += `<p>${i} Division Table</p>`
+                    for (let a = 1; a <= rows; a++) {
+                        myScreen.innerHTML += `<p>${i} / ${a} = ${(i / a).toFixed(2)}</p>`;
+                    }
+                }
+            }
+
+            
+        }
+
+    </script>
+</body>
+
+</html>

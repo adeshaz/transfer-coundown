@@ -1,0 +1,2004 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex; 
+   flex-direction: column;
+   align-content: center;
+   width: 100%; 
+}
+header{
+    width: 100%;
+    background-color:white;
+    display: flex;
+    justify-content: start;
+    position: fixed;
+    /* align-items: center; */
+
+}
+.container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    background-color: white;
+    padding: 10px 30px;
+
+}
+.box1a{
+    display: flex;
+    justify-content: start;
+     align-items: center; 
+    text-decoration: none;
+    width: 35%;
+    height: 100%;
+}
+.container>:nth-child(1){
+    display: flex;
+    justify-content: start;
+    flex-basis: 35%;
+    cursor: pointer;
+    /* align-items: center; */
+    width: 50%;
+    height: 100%;
+}
+.box2{
+    flex-basis: 30%;
+    display: flex;
+    align-items: center; 
+    text-decoration : none;
+    /* height: 100%;
+    width: 60%; */
+    justify-content: space-evenly;
+    font-family: "Lato", sans-serif;
+    font-size: 20px;
+}
+.box2>a:nth-child(1){
+    display: flex;
+    /* justify-content: center;  */
+    text-decoration: none;
+    align-items: center;
+    color: black;
+    gap: 3px;
+}
+.box2>a:nth-child(2){
+    display: flex;
+    /* justify-content: center;  */
+    text-decoration: none;
+    align-items: center;
+    color: black;
+}
+.box2>a:nth-child(3){
+    display: flex;
+    /* justify-content: center; */
+    text-decoration: none;
+    align-items: center;
+    color: crimson;
+}
+.box2>a:nth-child(4){
+    display: flex;
+     /* justify-content: center;  */
+    text-decoration: none;
+    align-items: center;
+    color: black;
+    gap: 3px;
+}
+.box2>a:hover{
+    color: crimson;
+    text-decoration: underline crimson;
+    cursor: pointer;
+}
+.box3{
+    background-color: white;
+    display: flex;
+    justify-content: end;
+    flex-basis: 35%;
+     align-items: center; 
+    /* width: 35%;
+    height: 100%; */
+    gap: 10px;
+}
+.box3a{
+    display: flex;
+    color: black;
+    align-items: center;
+    background:rgb(240,240,248);
+    text-decoration: none;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    width: 8%;
+    height: 100%;
+    border-radius: 100%;
+    justify-content: center;
+ 
+}
+.box3a:hover{
+    border: 2px solid white;
+    outline:2px solid gray;
+}
+.box3b{
+    color: white;
+    background-color: crimson;
+    height: 120%;
+    width: 30%;
+    border-radius: 50px;
+    font-size: 16px;
+    cursor: pointer;
+    justify-content: end;
+    align-items: center;
+    border: white;
+    font-family:"Helvetica Neue", Helvetica, Arial, sans-serif ;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 18px;
+}
+.box3b:hover{
+    border: 2px solid white;
+    outline:2px solid red;
+}
+/* section1 */
+.nav-container{
+    display: flex;
+     padding-top: 80px ;
+     padding-left: 22%;
+     padding-right: 20%; 
+     align-items: center;
+     justify-content: center;
+}
+.nav1{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    background-color: white;
+    border-bottom: 1px solid rgb(196, 192, 192);
+    padding-bottom: 50px;
+
+
+}
+.nav1>h1:nth-child(1){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 62px;
+    font-weight: 700;
+    line-height: 70px;
+    justify-content: center;
+    /* margin-bottom: 10px; */
+} 
+.nav1>p:nth-child(2){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 40px;
+    padding-right:30% ;
+    justify-content: center;
+}
+.nav1c{
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 38px;
+    color: crimson;
+    cursor: pointer;
+    justify-content: center;
+}
+section{
+    display: flex;
+    padding-top: 40px ;
+    padding-left: 22%;
+    padding-right: 20%; 
+    width: 100%; 
+    justify-content: center;
+
+}
+.span-container{
+    display: flex;
+     width: 100%;
+    /* height: 100%;  */
+    gap: 28px;
+    align-items: center;
+    /* border: 2px solid rgb(50, 14, 150);  */
+}
+.span-container>.span1{
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    height: 100%;
+    width: 14%;
+    color: white;
+     /* display: flex; 
+    align-items: center; */
+    border-radius: 40px;
+    border: red;
+    background-color:red;
+    cursor: pointer;
+    /* margin-bottom: 10px; */
+}
+.span-container>.span2,.span-container>.span4{
+    height: 100%;
+    width: 10%;
+    border-radius: 40px;
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-color:black;
+    align-items: center;
+
+}
+.span2:hover{
+    border-color: crimson;
+    cursor: pointer;
+    outline: red;
+}
+.span-container>.span3{
+    height: 100%;
+    width: 14%;
+    border-radius: 40px;
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    border-color:black;
+}
+.span3:hover{
+    border-color: crimson;
+    cursor: pointer;
+    outline: red;
+}
+.span-container>.span5{
+
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: none;
+    justify-content: center;
+    
+}
+.span-container>.span5>:nth-child(1){
+    text-decoration: underline black;
+    color: black;
+    cursor: pointer;
+    align-items: center;
+    display: flex;
+    align-self:end;
+    padding-top: 20px;    
+}
+.span-container>.span4:hover{
+    border-color: crimson;
+    cursor: pointer;
+    outline: red;
+}
+.span-container>.span5>:nth-child(1):hover{
+    text-decoration:underline;
+    cursor: pointer;
+    color: crimson;
+}
+ .section-group{
+    /* display:flex ; */
+    /* justify-content: center;  */
+     align-items: center;
+     padding-top: 40px;
+
+} 
+.section-container{
+    display: flex;
+    flex-direction: column;
+     padding-left: 400px; 
+}  
+.section1{
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 42px;
+    width: 60%;
+    align-items: center;
+    
+}
+.section2{
+    flex-direction: column;
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 24.5px;
+    font-weight: 500;
+    line-height: 35px;
+    width: 60%;
+    padding-top: 10px;
+
+}
+.section3{
+    display: flex;
+    flex-direction: row;
+    padding-top: 5px;
+    padding-left: 21.5%;
+    padding-right: 20%;
+    gap: 5px;
+    align-items: center;
+    font-size: 20px;
+}
+.section3>p:nth-child(1){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-weight: 600;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+    color: crimson;
+}
+.section3>p:nth-child(2){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-weight: bold;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+    color: black;
+}
+.section3>p:nth-child(3){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    
+    font-weight: 600;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+    color: crimson;
+}
+.section3>p:nth-child(4){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    
+    font-weight: bold;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+    color: black;
+}
+.section3>p:nth-child(5){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    
+    font-weight: 600;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+    color: crimson;
+}
+.section3>p:nth-child(6){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    
+    font-weight: 400;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+    color: black;
+}
+.section3>p:nth-child(1):hover{
+            cursor: pointer;
+            color: darkred;
+}
+.section3>p:nth-child(3):hover{
+    cursor: pointer;
+    color: darkred;
+}
+.section3>p:nth-child(5):hover{
+    cursor: pointer;
+    color: darkred;
+}
+.section3>p:not(.knot){
+    gap:0px;
+}
+.knot{
+    gap: 0px;
+}
+.section-manager{
+    display: flex;
+    flex-direction: column;
+    padding-top: 0px ;
+    padding-left: 21.5%;
+    padding-right: 20%;
+    padding-bottom: 80px;
+}
+.section-manager>h1{
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: darkgray;
+}
+.section-manager>h1:hover{
+    cursor: pointer;
+    color: crimson;
+}
+.section-group2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+     width: 70%; 
+    padding-left: 400px;
+    height: 32%; 
+
+   
+
+}
+.nav-container2{
+    align-items: center;
+    flex-direction:column;
+     background-color:hsl(240,36%,95%); 
+     text-decoration: none;
+     height:100%;
+     padding-bottom: 20px;
+     
+    
+}
+.high{
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 44px;
+    padding-top: 40px;
+    padding-left: 38px;
+    width: 100%;
+    padding-bottom: 25px; 
+    justify-content: start;
+    background-color:hsl(240,36%,95%); 
+    
+}
+.high2{
+    background-color:hsl(240,36%,95%); 
+}
+.emailsend{
+    width: 100%;
+    display: flex;
+    padding-left: 38px;
+    gap: 20px;
+    height: 100%;
+}
+.email{
+    flex-basis: 65%;
+    display: flex;
+    height:20% ;
+    
+}
+label{
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 20px;
+    padding-left: 38px;
+    font-weight: bold;
+}
+.email1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 20%;
+    outline: white;
+    border-color: crimson;
+    background-color:crimson;
+    border-radius: 50px;
+    font-size: 20px;
+    cursor: pointer;
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    width:16% ;
+}
+.email1>a:nth-child(1){
+    text-decoration: none;
+    color: white;
+}
+.email1:hover{
+        border:2px solid white;
+        outline:3px solid crimson;
+}
+.division{
+    display: flex;
+    flex-direction:row;
+    width: 100%;
+    padding-top: 20px;
+    padding-left: 400px;
+    justify-content:start;
+    align-items: center;
+}
+.divisiona{
+    font-size: 18px;
+    width: 62%; 
+    display: flex;
+    background: 5% solid white;
+    border-bottom: 2px solid rgb(196, 195, 199);
+    padding-bottom: 20px;
+}
+.divi{
+    width: 58%;
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-weight: 400;
+    line-height: 27px;
+    justify-content: start;
+    align-items: center;
+    flex-direction:row;
+    padding-left: 30px;
+}
+.divisionb{
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 0px;
+    justify-content: start;
+    width: 40%;
+    
+}
+.divisionb>i{
+    cursor: pointer;
+    line-height: 27px;
+    color: crimson;
+   
+}
+.divisionb>a{
+    text-decoration: none;
+    color: crimson;
+    cursor: pointer;
+    font-weight: 400;
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    line-height: 27px;
+}
+nav>h1>:nth-child(1){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 44px;
+    color: black;
+    padding-left: 10px;
+}
+nav>h1>:nth-child(2){
+    width: 100%;
+}
+ .section-box{
+     justify-content: center;   
+     align-items: center; 
+     width: 60%; 
+     padding-left: 400px;  
+ } 
+.section-box1{
+     display: flex; 
+    flex-direction: column;
+     padding-top: 40px ;
+    /* padding-left: 6%; */
+    /* padding-right: 20%;   */
+    width: 100%;  
+}
+ .section-box2{
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 42px;
+    width: 100%;
+    padding-top: 60px;
+}
+.section-box2:hover{
+    cursor: pointer;
+    color: crimson;
+}
+ .section-box3{
+        display: flex;
+        flex-direction: column;
+        font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+        font-size: 25px;
+        font-weight: 500;
+        line-height: 40px;
+        width: 100%;
+        padding-top: 10px; 
+}
+ .section-box4{
+    display: flex;
+    /* flex-direction: row; */
+    padding-top: 5px;
+    padding-right: 20%;
+    gap: 5px;
+    align-items: center;
+} 
+.section-box4>p:nth-child(1){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+    color: crimson;
+}
+.section-box4>p:nth-child(2){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+    color: black;
+}
+.section-box4>p:nth-child(3){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+    color: black;
+}
+.section-box4>p:nth-child(4){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+    color: black;
+}
+.section-box4>p:nth-child(5){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+    color: crimson;
+}
+.section-box4>p:nth-child(6){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+    color: black;
+}
+.section-box4>p:nth-child(1):hover{
+            cursor: pointer;
+            color: darkred;
+}
+/* .section-box4>p:nth-child(3):hover{
+     cursor: pointer;
+    color: darkred; 
+} */
+.section-box4>p:nth-child(5):hover{
+    cursor: pointer;
+    color: darkred;
+}
+.section-man{
+    display: flex;
+    flex-direction:row;
+    padding-top: 0px ;
+    padding-right: 20%;
+    /* padding-bottom: 0px; */
+}
+.section-man>p:nth-child(1){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: rgb(122,122,128);
+    text-transform: uppercase;
+}
+.section-man>p:nth-child(2){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: black;
+    text-transform: uppercase;   
+}
+.section-man>p:nth-child(3){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: rgb(122,122,128);
+    text-transform: uppercase;
+    padding-left: 5px;
+}
+.section-man>p:nth-child(1):hover{
+    cursor: pointer;
+    color: crimson;
+}
+.section-man>p:nth-child(3):hover{
+    cursor: pointer;
+    color: crimson;
+}
+/* section4 */
+.sectio-box{
+    justify-content: center;   
+    align-items: center; 
+    width: 65%; 
+    padding-left: 400px;   
+} 
+.sectio-box1{
+    display: flex; 
+   flex-direction: column;
+    padding-top: 40px ; 
+   width: 100%;  
+}
+.sectio-box2{
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 38px;
+   font-weight: 700;
+   line-height: 42px;
+   width: 100%;
+   padding-top: 60px;
+}
+.sectio-box2:hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sectio-box3{
+       display: flex;
+       flex-direction: column;
+       font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+       font-size: 25px;
+       font-weight: 500;
+       line-height: 40px;
+       width: 100%;
+       padding-top: 10px; 
+}
+.sectio-box4{
+   display: flex;
+   /* flex-direction: row; */
+   padding-top: 5px;
+   padding-right: 20%;
+   gap: 5px;
+   align-items: center;
+} 
+.sectio-box4>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: crimson;
+}
+.sectio-box4>p:nth-child(2){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: bold;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.sectio-box4>p:nth-child(3){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.sectio-box4>p:nth-child(1):hover{
+           cursor: pointer;
+           color: darkred;
+}
+.sectio-man{
+   display: flex;
+   flex-direction:row;
+   padding-top: 0px ;
+   padding-right: 0%;
+}
+.sectio-man>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+}
+.sectio-man>p:nth-child(2){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: black;
+   text-transform: uppercase;   
+}
+.sectio-man>p:nth-child(3){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.sectio-man>p:nth-child(4){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: black;
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.sectio-man>p:nth-child(5){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.sectio-man>p:nth-child(6){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: black;
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.sectio-man>p:nth-child(7){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.sectio-man>p:nth-child(8){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color:black;
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.sectio-man>p:nth-child(9){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.sectio-man>p:nth-child(10){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: black;
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.secti-box>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 0px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+   padding-left: 0px;
+   display: flex;
+   display: column;   
+}
+.sectio-man>p:nth-child(1):hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sectio-man>p:nth-child(3):hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sectio-man>p:nth-child(5):hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sectio-man>p:nth-child(7):hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sectio-man>p:nth-child(9):hover{
+   cursor: pointer;
+   color: crimson;
+}
+.secti-box>p:nth-child(1):hover{
+   cursor: pointer;
+   color: crimson;
+}
+
+/* section5 
+note: i did not close the div of class=sect"sect-box4" */
+.sect-box{
+    justify-content: center;   
+    align-items: center; 
+    width: 75%;   
+    padding-left: 400px; 
+    
+} 
+.sect-box1{
+    display: flex; 
+   flex-direction: column;
+    padding-top: 40px ; 
+   width: 100%;  
+}
+.sect-box2{
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 38px;
+   font-weight: 700;
+   line-height: 42px;
+   width: 90%;
+   padding-top: 60px;
+}
+.sect-box2:hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sect-box3{
+       display: flex;
+       flex-direction: column;
+       font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+       font-size: 25px;
+       font-weight: 500;
+       line-height: 40px;
+       width: 89%;
+       padding-top: 10px; 
+}
+.sect-box4{
+   display: flex;
+   /* flex-direction: row; */
+   padding-top: 5px;
+   padding-right: 0%;
+   gap: 5px;
+   align-items: center;
+} 
+.sect-box4>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: crimson;
+}
+.sect-box4>p:nth-child(2){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: bold;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.sect-box4>p:nth-child(3){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.sect-box4>p:nth-child(1):hover{
+           cursor: pointer;
+           color: darkred;
+}
+.sect-man{
+   display: flex;
+   flex-direction:row;
+   padding-top: 0px ;
+   padding-right: 20%;
+}
+.sect-man>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+}
+.sect-man>p:nth-child(1):hover{
+   cursor: pointer;
+   color: crimson;
+}
+/* section6 */
+
+.sec-box{
+    
+    justify-content: center;   
+    align-items: center; 
+} 
+.sec-box1{
+    display: flex; 
+   flex-direction: column;
+    padding-top: 40px ; 
+   width: 100%;  
+}
+.sec-box2{
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 38px;
+   font-weight: 700;
+   line-height: 42px;
+   width: 100%;
+   padding-top: 60px;
+}
+.sec-box2:hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sec-box3{
+       display: flex;
+       flex-direction: column;
+       font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+       font-size: 25px;
+       font-weight: 500;
+       line-height: 40px;
+       width: 85%;
+       padding-top: 10px; 
+}
+.sec-box4{
+   display: flex;
+   padding-top: 5px;
+   padding-right: 20%;
+   gap: 5px;
+   align-items: center;
+} 
+.sec-box4>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: crimson;
+}
+.sec-box4>p:nth-child(2){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: bold;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.sec-box4>p:nth-child(3){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.sec-box4>p:nth-child(1):hover{
+           cursor: pointer;
+           color: darkred;
+}
+.sec-man{
+   display: flex;
+   flex-direction:row;
+   padding-top: 0px ;
+   padding-right: 20%;
+}
+.sec-man>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+}
+.sec-man>p:nth-child(2){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: black;
+   text-transform: uppercase;   
+}
+.sec-man>p:nth-child(3){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.sec-man>p:nth-child(4){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: black;
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.sec-man>p:nth-child(5){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.sec-man>p:nth-child(6){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: black;
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.sec-man>p:nth-child(7){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.sec-man>p:nth-child(1):hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sec-man>p:nth-child(3):hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sec-man>p:nth-child(5):hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sec-man>p:nth-child(7):hover{
+   cursor: pointer;
+   color: crimson;
+}
+
+/* section7 */
+
+.se-box{
+    justify-content: center;   
+    align-items: center; 
+} 
+.se-box1{
+    display: flex; 
+   flex-direction: column;
+    padding-top: 40px ; 
+   width: 100%;  
+}
+.se-box2{
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 38px;
+   font-weight: 700;
+   line-height: 42px;
+   width: 90%;
+   padding-top: 60px;
+}
+.se-box2:hover{
+   cursor: pointer;
+   color: crimson;
+}
+.se-box3{
+       display: flex;
+       flex-direction: column;
+       font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+       font-size: 25px;
+       font-weight: 500;
+       line-height: 40px;
+       width: 85%;
+       padding-top: 10px; 
+}
+.se-box4{
+   display: flex;
+   padding-top: 5px;
+   padding-right: 20%;
+   gap: 5px;
+   align-items: center;
+} 
+.se-box4>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: crimson;
+}
+.se-box4>p:nth-child(2){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: bold;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.se-box4>p:nth-child(3){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.se-box4>p:nth-child(1):hover{
+           cursor: pointer;
+           color: darkred;
+}
+.se-man{
+   display: flex;
+   flex-direction:row;
+   padding-top: 0px ;
+   padding-right: 20%;
+}
+.se-man>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+}
+.se-man>p:nth-child(2){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: black;
+   text-transform: uppercase;   
+}
+.se-man>p:nth-child(3){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.se-man>p:nth-child(4){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: black;
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.se-man>p:nth-child(5){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+   padding-left: 5px;
+}
+.se-man>p:nth-child(1):hover{
+   cursor: pointer;
+   color: crimson;
+}
+.se-man>p:nth-child(3):hover{
+   cursor: pointer;
+   color: crimson;
+}
+.se-man>p:nth-child(5):hover{
+   cursor: pointer;
+   color: crimson;
+}
+/* section8 */
+.s-box{
+    justify-content: center;   
+    align-items: center; 
+} 
+.s-box1{
+    display: flex; 
+   flex-direction: column;
+    padding-top: 40px ; 
+   width: 100%;  
+}
+.s-box2{
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 38px;
+   font-weight: 700;
+   line-height: 42px;
+   width: 90%;
+   padding-top: 60px;
+}
+.s-box2:hover{
+   cursor: pointer;
+   color: crimson;
+}
+.s-box3{
+       display: flex;
+       flex-direction: column;
+       font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+       font-size: 25px;
+       font-weight: 500;
+       line-height: 40px;
+       width: 85%;
+       padding-top: 10px; 
+   
+}
+.s-box4{
+   display: flex;
+   padding-top: 5px;
+   padding-right: 20%;
+   gap: 5px;
+   align-items: center;
+} 
+.s-box4>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: crimson;
+}
+.s-box4>p:nth-child(2){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: bold;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.s-box4>p:nth-child(3){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.s-box4>p:nth-child(1):hover{
+           cursor: pointer;
+           color: darkred;
+}
+.s-man{
+   display: flex;
+   flex-direction:row;
+   padding-top: 0px ;
+   padding-right: 20%;
+}
+.s-man>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+}
+
+.s-man>p:nth-child(1):hover{
+   cursor: pointer;
+   color: crimson;
+}
+/* section9 */
+.sel-box{
+    
+    justify-content: center;   
+    align-items: center; 
+} 
+.sel-box1{
+    display: flex; 
+   flex-direction: column;
+    padding-top: 40px ; 
+   width: 100%;  
+}
+.sel-box2{
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 38px;
+   font-weight: 700;
+   line-height: 42px;
+   width: 90%;
+   padding-top: 60px;
+}
+.sel-box2:hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sel-box3{
+       display: flex;
+       flex-direction: column;
+       font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+       font-size: 25px;
+       font-weight: 500;
+       line-height: 40px;
+       width: 90%;
+       padding-top: 10px; 
+   
+}
+.sel-box4{
+   display: flex;
+   padding-top: 5px;
+   padding-right: 20%;
+   gap: 5px;
+   align-items: center;
+} 
+.sel-box4>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: crimson;
+}
+.sel-box4>p:nth-child(2){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: bold;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.sel-box4>p:nth-child(3){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.sel-box4>p:nth-child(1):hover{
+           cursor: pointer;
+           color: darkred;
+}
+.sel-man{
+   display: flex;
+   flex-direction:row;
+   padding-top: 0px ;
+   padding-right: 20%;
+}
+.sel-man>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+}
+
+.sel-man>p:nth-child(1):hover{
+   cursor: pointer;
+   color: crimson;
+}
+/* section10 */
+.sell-box{
+    
+    justify-content: center;   
+    align-items: center; 
+} 
+.sell-box1{
+    display: flex; 
+   flex-direction: column;
+    padding-top: 40px ; 
+   width: 100%;  
+}
+.sell-box2{
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 38px;
+   font-weight: 700;
+   line-height: 42px;
+   width: 90%;
+   padding-top: 60px;
+}
+.sell-box2:hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sell-box3{
+       display: flex;
+       flex-direction: column;
+       font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+       font-size: 25px;
+       font-weight: 500;
+       line-height: 40px;
+       width: 90%;
+       padding-top: 10px; 
+
+   
+}
+.sell-box4{
+   display: flex;
+   padding-top: 5px;
+   padding-right: 20%;
+   gap: 5px;
+   align-items: center;
+} 
+.sell-box4>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: crimson;
+}
+.sell-box4>p:nth-child(2){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: bold;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.sell-box4>p:nth-child(3){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.sell-box4>p:nth-child(1):hover{
+           cursor: pointer;
+           color: darkred;
+}
+.sell-man{
+   display: flex;
+   flex-direction:row;
+   padding-top: 0px ;
+   padding-right: 20%;
+}
+.sell-man>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+}
+.sell-man>p:nth-child(2){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: black;
+    text-transform: uppercase;
+ }
+ .sell-man>p:nth-child(3){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: rgb(122,122,128);
+    text-transform: uppercase;
+ }
+ .sell-man>p:nth-child(4){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: black;
+    text-transform: uppercase;
+ }
+ .sell-man>p:nth-child(5){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: rgb(122,122,128);
+    text-transform: uppercase;
+ }
+
+.sell-man>p:nth-child(1):hover{
+   cursor: pointer;
+   color: crimson;
+}
+.sell-man>p:nth-child(3):hover{
+    cursor: pointer;
+    color: crimson;
+ }
+ .sell-man>p:nth-child(5):hover{
+    cursor: pointer;
+    color: crimson;
+ }
+ /* section11 */
+ .hell-box{
+    
+    justify-content: center;   
+    align-items: center; 
+} 
+.hell-box1{
+    display: flex; 
+   flex-direction: column;
+    padding-top: 40px ; 
+   width: 100%;  
+}
+.hell-box2{
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 38px;
+   font-weight: 700;
+   line-height: 42px;
+   width: 90%;
+   padding-top: 60px;
+}
+.hell-box2:hover{
+   cursor: pointer;
+   color: crimson;
+}
+.hell-box3{
+       display: flex;
+       flex-direction: column;
+       font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+       font-size: 25px;
+       font-weight: 500;
+       line-height: 40px;
+       width: 90%;
+       padding-top: 10px; 
+   
+}
+.hell-box4{
+   display: flex;
+   padding-top: 5px;
+   padding-right: 20%;
+   gap: 5px;
+   align-items: center;
+} 
+.hell-box4>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: crimson;
+}
+.hell-box4>p:nth-child(2){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: bold;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.hell-box4>p:nth-child(3){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 20px;
+   font-weight: 600;
+   line-height: 40px;
+   display: flex;
+   flex-direction: row;
+   color: black;
+}
+.hell-box4>p:nth-child(1):hover{
+           cursor: pointer;
+           color: darkred;
+}
+.hell-man{
+   display: flex;
+   flex-direction:row;
+   padding-top: 0px ;
+   padding-right: 20%;
+}
+.hell-man>p:nth-child(1){
+   font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+   font-size: 17px;
+   font-weight: 700;
+   line-height: 44px;
+   color: rgb(122,122,128);
+   text-transform: uppercase;
+}
+.hell-man>p:nth-child(2){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: black;
+    text-transform: uppercase;
+ }
+ .hell-man>p:nth-child(3){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: rgb(122,122,128);
+    text-transform: uppercase;
+ }
+ .hell-man>p:nth-child(4){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: black;
+    text-transform: uppercase;
+ }
+ .hell-man>p:nth-child(5){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: rgb(122,122,128);
+    text-transform: uppercase;
+ }
+ .hell-man>p:nth-child(6){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: black;
+    text-transform: uppercase;
+ }
+ .hell-man>p:nth-child(7){
+    font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 44px;
+    color: rgb(122,122,128);
+    text-transform: uppercase;
+ }
+
+.hell-man>p:nth-child(1):hover{
+   cursor: pointer;
+   color: crimson;
+}
+.hell-man>p:nth-child(3):hover{
+    cursor: pointer;
+    color: crimson;
+ }
+ .hell-man>p:nth-child(5):hover{
+    cursor: pointer;
+    color: crimson;
+ }
+ .hell-man>p:nth-child(7):hover{
+    cursor: pointer;
+    color: crimson;
+ }
+ /* section12 */
+ .lola{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;   
+    align-items: center;
+    padding-bottom: 120px;
+ }
+ .pagination{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    text-transform: capitalize;
+    cursor: pointer;
+ }
+    .pagination>p:nth-child(1){
+        font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 27px;
+        color: black;
+    }
+    .pagination>p:nth-child(2){
+        font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 27px;
+        color: crimson;
+        padding-left: 5px;
+    }
+    .pagination>p:nth-child(3){
+        font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 27px;
+        color: black;
+    }
+    .pagination>p:nth-child(4){
+        font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 27px;
+        color: crimson;   
+    }
+    /* footer */
+    footer{
+        width: 100%;
+         background-color: rgb(41,41,44); 
+    }
+     .footer-group{
+        display: flex;
+        padding-bottom: 50px;   
+          background-color: rgb(41,41,44); 
+         width: 100%; 
+     }  
+    .footer-box{
+         display: flex;
+        justify-content:start;
+         align-items:start;
+         padding-top: 40px; 
+         flex-direction:column;
+        width: 100%;
+        flex-basis: 50%;
+    
+    }
+    .footer-box>img{
+        display: flex;
+        width: 50%;
+        padding-left: 100px;
+
+
+    }
+    .footer-big{
+        display: flex;
+        justify-content:start;
+        align-items:start;
+        flex-direction: row;
+        flex-basis: 50%;
+        padding-top: 60px;
+        gap: 50px;
+    }
+    .footer-text1{
+        font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+        font-size: 23px;
+        font-weight: 500;
+        line-height: 40px;
+        color: white;
+        padding-left: 20px;
+        justify-content: start;
+        align-items:start;
+        display: flex;
+        flex-direction: column;
+        padding-top: 0px;
+         flex-basis: 50%;
+    } 
+    .footer-text2{
+        font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+        font-size: 23px;
+        font-weight: 500;
+        line-height: 40px;
+        color: white;
+        padding-left: 20px;
+        justify-content: start;
+        align-items:start;
+        display: flex;
+        flex-direction: column;
+        padding-top: 0px;
+         flex-basis: 50%;
+    } 
+    .footer-text3{
+        font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+        font-size: 23px;
+        font-weight: 500;
+        line-height: 40px;
+        color: white;
+        padding-left: 20px;
+        justify-content: start;
+        align-items: start;
+        display: flex;
+        flex-direction: column;
+        padding-top: 0px;
+         flex-basis: 30%;
+    } 
+    .footer-big>.lin{
+        text-decoration:underline;
+        color: white;
+    }
+    
+    .footer-text1>a:nth-child(4){
+        text-decoration:underline;
+        color: rgb(248,225,159);
+    }
+    .footer-text2>a{
+        text-decoration:underline;
+        color: white;
+    }
+    .footer-text3>a{
+        text-decoration:underline;
+        color: white;
+    }
+    .footer-text1>a{
+        text-decoration:underline;
+        color:white;
+    }
+    .footer-text1>a:hover{
+        cursor: pointer;
+        color: crimson;
+    }
+    .footer-text2>a:hover{
+        cursor: pointer;
+        color: crimson;
+    }
+    .footer-text3>a:hover{
+        cursor: pointer;
+        color: crimson;
+    }
+    /* last section */
+    .footer-span{
+             display:flex; 
+             justify-content:start; 
+            align-items:start; 
+            padding-top: 60px;
+            padding-bottom: 5%;
+            padding-left: 50px;
+    }
+    .footer-nav{
+        /* width: 100%; */
+        font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 30px;
+         display: flex;
+         flex-basis: 50%;
+        flex-direction: column; 
+        color:rgb(158,158,168);
+        align-items:start;
+        padding-left: 50px;
+    }
+    .footer-nav>p:nth-child(2){
+        width: 70%;
+    }
+    .footer-king{
+        display: flex;
+        flex-direction: column;
+        justify-content:start;
+        align-items:start;
+        width: 100%;
+        line-height: 30px;
+        color:rgb(158,158,168);
+        font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+        font-size: 20px;
+    
+    }
+    .footer-queen{
+        font-family: "Calibre", system-ui," -apple-system", BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 30px;
+        color: white;
+        padding-left: 0px;
+        justify-content: start;
+        align-items:start;
+        display: flex;
+        flex-direction: row;
+         flex-basis: 65%;
+         gap: 25px;
+
+    }
+    .footer-queen>a{
+      color:rgb(158,158,168);
+      text-decoration:underline;
+    }
+    .footer-queen>a:hover{
+        color:crimson;
+        text-decoration: underline;
+      }
+
+    .footer-note{
+        display: flex;
+        flex-direction:row;
+        justify-content: start;
+        align-items:start;
+        gap: 5px;
+
+
+    }
+    .footer-note>a{
+        color:rgb(158,158,168);
+        text-decoration:underline;
+      }
+    .footer-note>a:hover{
+        color:crimson;
+        text-decoration:underline;
+      }
+      .queen{
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+      }
+      .queen>a{
+        color:rgb(158,158,168);
+        text-decoration:underline;
+      }
+      .queen>a:hover{
+        color:crimson;
+        text-decoration:underline;
+      }
+
+

@@ -1,0 +1,129 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+      //  object is a special data type in JavaScript that allows you to store collections of data and more complex entities.
+      //   An object is a standalone entity, with properties and type. It's similar to real-life objects, like a car,
+      //    which has properties like color, brand, and model.
+
+      let data = {
+        name : "John Doe",
+        school : "ABC High School",
+        course : "Computer Science",
+        isStudent: false,
+        subjects: ["Math", "Science", "History"],
+      }
+        console.log(data);
+        console.log(data.name); // Accessing property using dot notation
+        console.log(data.school); // Accessing property using dot notation
+        console.log(data.course); // Accessing property using dot notation
+        console.log(data.isStudent); // Accessing property using dot notation
+        console.log(data.subjects); // Accessing property using dot notation
+        data.name = "Jane Smith"; // Modifying a property
+        console.log(data.subjects[0]); // Accessing an element in the subjects array
+        console.log(data.subjects[1]); // Accessing an element in the subjects array
+        console.log(data.subjects[2]); // Accessing an element in the subjects array
+        //nested object
+        let mydata = {
+            name: "John Doe",
+            school: "ABC High School",
+            course: "Computer Science",
+            address: {
+                street: "123 Main St",
+                city: "Anytown",
+                state: "CA",
+                zip: "12345"
+            }
+        };
+        console.log(mydata.address.street); // Accessing nested property
+        mydata.address.street = "456 Elm St"; // Modifying nested property
+        console.log(mydata); // Displaying the entire object
+        mydata.address.country = "USA"; // Adding a new property to the nested object
+        console.log(mydata.address.country); // Accessing the newly added property
+        console.log(mydata); // Displaying the entire object after modification
+
+        // let allData = {
+        //     name : "Aisha",
+        //     school : "XYZ Academy",
+        //     course : "Mathematics",
+        //     friends :[ "bimbo", "simi", "tolu", "bimbo@gmail.com"],
+        // }
+        // console.log(allData);
+        // console.log(allData.friends[0]); // Accessing the first friend
+        // console.log(allData.friends[1]); // Accessing the second friend
+        // console.log(allData.friends[2]); // Accessing the third friend
+        // console.log(allData.friends[3]); // Accessing the fourth friend (email)
+        // allData.friends.splice(0, 1, "abimbola"); // adding a new friend by replacing the first one
+        // console.log(allData.friends); // Displaying the updated friends array
+        // console.log(allData);
+        // allData.friends.pop(); // Removing the last friend from the array
+        // console.log(allData); // Displaying the object after removing the last friend
+        // allData.friends.push("adeola"); // Adding a new friend to the end of the array
+        // console.log(allData); // Displaying the object after adding a new friend
+        // allData.friends.shift(); // Removing the first friend from the array
+        // console.log(allData); // Displaying the object after removing the first friend
+
+//nested object
+let myData ={
+    name:"Aisha",
+    school: "SQI",
+    course :"Cybersecurity",
+    friends:{
+        username: "Abimbola",
+        age: 16
+    },
+    myInfo:{
+        email:"aisha@gmail.com",
+        phone: "08123456789"
+    }
+}
+console.log(myData.friends.username);
+myData.friends.username ="Bimbo"
+console.log(myData);
+myData.friends.course ="Data Science"
+console.log(myData);
+console.log(myData);
+
+//array inside object 11-06-2025
+
+let allData ={
+    name:"Aisha",
+    school: "SQI",
+    course :"Cybersecurity",
+    friends:["Abimbola","Bimbo","Ade"]
+        
+    }
+    console.log(allData);
+    console.log(allData.friends);
+    console.log(allData.friends[0]);
+    allData.friends.push("Bola")
+    console.log(allData);
+    //array of object
+    let info = ["Aisha", 16, "SQI","cybersecurity"];
+    let newinfo ={
+        email:"aisha@gmail.com",
+        phone: "08123456789"
+    }
+    info.unshift(newinfo) //unshift adds an element to the beginning of the array
+    console.log(info);
+    console.log(info[0].phone);
+    let fruits =["Apple" , "Mango ", "Banana",{
+        name: "Pineapple",
+        color: "Green",
+        taste : "sweet",
+    }]
+    console.log(fruits);
+    console.log(fruits[3].name); //pineapple
+    console.log(fruits[3].color);
+    
+
+
+    
+    
+    </script>
+</body>
+</html>

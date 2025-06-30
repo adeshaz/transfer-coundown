@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+   align-content: center;
+   width: 100%; 
+}
+/* .group>button>i:nth-child(1){
+    color: tomato;
+} */
+.leader{
+    align-items: center;
+    display: flex;
+    width: 100%;
+    justify-content: start;
+}
+.follower1{
+    display: flex;
+    /* justify-content: start; */
+    align-items: center;
+    list-style-type: none;
+    text-decoration: none;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    padding: 30px 30px;
+    border: 5px solid rgb(170, 18, 18);
+}
+.box1{
+    display: flex;
+    justify-content: start;
+     align-items: center; 
+    text-decoration: none;
+    width: 35%;
+    height: 10%;
+    border: 2px solid black;
+    
+
+}
+
+.follower1>:nth-child(1){
+    justify-content: start;
+    display: flex;
+    flex-direction: row;
+    width: 10%;
+    height: 100%;
+    border: 5px solid rgb(170, 18, 18);
+
+}
+.follower2{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    list-style-type: none;
+    text-decoration: none;
+    flex-direction: row;
+    font-family: "Montserrat", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" ;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    color: black;
+    /* flex-basis: 30%;  */
+    gap: 50px;
+    border: 5px solid rgb(170, 18, 18);
+
+    
+}
+.follower2> li>a:nth-child(1){
+    /* width: 30%; */
+    /* justify-content: start; */
+    align-items: center;
+    display: flex;
+    border: 2px solid red;
+}
+.follower2>a:nth-child(2){
+    /* width: 30%; */
+    /* justify-content: start; */
+    align-items: center;
+    display: flex;
+    border: 2px solid red;
+}
+.follower2>a:nth-child(3){
+    /* width: 30%; */
+    /* justify-content: start; */
+    align-items: center;
+    display: flex;
+    border: 2px solid red;
+}
+.follower2>a:nth-child(4){
+    /* width: 30%; */
+    /* justify-content: start; */
+    align-items: center;
+    display: flex;
+    border: 2px solid red;
+}
+.dropdown{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+    justify-content: end;
+
+}
+.down{
+    width: 12%;
+    height: 16%;
+    background: white;
+    color: tomato;
+    font-family: "sohne", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    justify-content: start;
+    font-size: 20px;
+    font-weight: 500;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border:1px black;
+    border-radius: 12px;
+    outline: 1px solid black;
+}
+.drop{
+    width: 15%;
+    height: 100%;
+    justify-content: start;
+    display: flex;
+    flex-direction: row;
+    color: tomato;
+     align-items: center;
+     justify-content:center ;
+
+}
+.down>button:nth-child(2){
+    font-family: "sohne", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    justify-content: start;
+    font-size: 20px;
+    font-weight: 500;
+    
+}

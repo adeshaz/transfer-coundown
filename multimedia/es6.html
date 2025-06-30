@@ -1,0 +1,51 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // This is a simple example of using ES6 features like let and const
+        // let allows you to declare variables that are block-scoped
+        function greet(){
+            console.log('Good morning')
+        }
+        greet()
+        // () => {}
+        const greeting = () => {
+            console.log("Good morning")
+        }
+        greeting();
+
+        // const is used to declare constants that cannot be reassigned
+        const calc = (a, b) => {
+            console.log(a + b) ;          //what is return meant to do? it returns a value from the function
+        }
+        calc(3,5);
+
+        let fruits = ['Apple', 'Banana', 'Cherry'];
+        fruits.forEach(function(fruit,index){
+            console.log(fruit,index)
+        })
+fruits.forEach((fruit, index) => {
+    console.log(fruit, index);
+});
+
+        // Template literals allow for easier string interpolation
+        let name = "John";
+        let age = 30;
+        console.log(`My name is ${name} and I am ${age} years old.`);
+
+        // Destructuring assignment
+        let person = { firstName: "Jane", lastName: "Doe" };
+        let { firstName, lastName } = person;
+        console.log(`Hello, my name is ${firstName} ${lastName}.`);
+
+        // Arrow functions
+        const add = (x, y) => x + y;
+        console.log(add(5, 3));
+
+    </script>
+</body>
+</html>

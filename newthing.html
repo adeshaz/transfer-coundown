@@ -1,0 +1,42 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        #myScreen{
+            display: flex;
+            flex-direction: column;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 20px;
+            line-height: 10px;
+            font-weight: 600;
+        
+        }
+    </style>
+    <div id="myScreen"></div>
+ <script>
+     for( let number =99 ; number >= 0; number--){
+            if( number > 1) {
+                document.getElementById('myScreen').innerHTML +=`<p> ${number} bottles of beer on the wall, ${number} bottles of beer.</p>     
+                <p> Take one down and pass it around , ${number -1} bottles of beer on the wall.</p>`
+            }
+
+            else if( number == 1){
+                document.getElementById('myScreen').innerHTML += `<p> ${number} bottle of beer on the wall, ${number} bottle of beer. </p>
+                 <p> Take one down and pass it around , no more bottles of beer on the wall. </p>`
+             }  
+            
+             else {
+                document.getElementById('myScreen').innerHTML += `<p> No more bottles of beer on the wall, no more bottles of beer. </p>
+                <p> Go to the store and buy some more, 99 bottles of beer on the wall. </p>`
+             }
+
+             
+         }
+ </script>   
+</body>
+</html>
+

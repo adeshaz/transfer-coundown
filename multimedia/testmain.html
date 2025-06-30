@@ -1,0 +1,67 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>  
+        .container {  
+            display: grid;  
+            grid-template-columns: 1fr 2fr 2fr; /* First row layout */  
+            gap: 10px; /* Space between items */  
+            padding: 20px; /* Padding around the grid */  
+        }  
+        
+        .grid-item {  
+            background-color: #2196F3; /* Background color for items */  
+            color: white; /* Text color */  
+            display: flex;  
+            justify-content: center; /* Center content horizontally */  
+            align-items: center; /* Center content vertically */  
+            height: 150px; /* Fixed height for items */  
+        }  
+        
+        .container-2 {  
+            display: grid;  
+            grid-template-columns: 2fr 2fr 1fr; /* Second row layout */  
+            gap: 10px; /* Space between items */  
+            padding: 20px; /* Padding around the grid */  
+        }  
+        
+        .grid-item img {  
+            max-width: 100%; /* Responsive image */  
+            max-height: 100%; /* Maintain aspect ratio */  
+            object-fit: cover; /* Cover the area */  
+        }  
+    </style>  
+</head>  
+<body>  
+
+<!-- First Row -->  
+<div class="container">  
+    <div class="grid-item">  
+        <img src="https://via.placeholder.com/150" alt="Image 1">  
+    </div>  
+    <div class="grid-item">  
+        <img src="https://via.placeholder.com/300x150" alt="Image 2">  
+    </div>  
+    <div class="grid-item">  
+        <img src="https://via.placeholder.com/300x150" alt="Image 3">  
+    </div>  
+</div>  
+
+<!-- Second Row -->  
+<div class="container-2">  
+    <div class="grid-item">  
+        <img src="https://via.placeholder.com/300x150" alt="Image 4">  
+    </div>  
+    <div class="grid-item">  
+        <img src="https://via.placeholder.com/300x150" alt="Image 5">  
+    </div>  
+    <div class="grid-item">  
+        <img src="https://via.placeholder.com/150" alt="Image 6">  
+    </div>  
+</div> 
+</body>
+</html>

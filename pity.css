@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* body{
+    display: flex;
+    justify-content: start;
+    align-content: center;
+    flex-direction: column;
+}
+/* Container with flex wrapping */  
+.container {  
+    /* display: flex;  
+    flex-direction: column; 
+    align-items: center; /* vertically center items */  
+    /* grid-template-columns: 20px; spacing between items  
+  }   */ */
+  
+  /* Style for the link/button */  
+  /* .see-all {  
+    font-size: 16px;  
+    display:flex;  
+    flex-direction:row;
+    align-items: center;  
+    text-decoration: none;  
+    color: #000;   */
+  }  
+  
+  /* Style for the pricing card */  
+  /* .pricing-card {  
+    background: #fff;  
+    padding: 20px;  
+    border-radius: 8px;  
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);  
+    min-width: 250px; /* so it doesn't get too narrow */ 
+    /* flex-direction: column; 
+    justify-content: start;
+  }  
+  
+  /* Making the buy button styled */  
+  /* .buy-btn {  
+    background-color: #ffcc00;  
+    border: none;  
+    padding: 10px 20px;  
+    border-radius: 4px;  
+    cursor: pointer;  
+    font-size: 14px;  
+  }   */
+  
+  /* @media(max-width: 600px) {  
+    /* On smaller screens, items stack vertically */  
+    /* .container {  
+      flex-direction: column;  
+      align-items: flex-start;   */
+    }   */
+  }   */ */ */
+
+  .container {  
+    position: relative;  
+    width: 600px; /* set your width */  
+  }  
+
+  /* The background image or section */  
+  .background-layer {  
+    width: 100%;  
+    height: auto;  
+  }  
+
+  /* The overlay or top layer text */  
+  .top-layer {  
+    position: absolute;  
+    top: 20px;  
+    left: 20px;  
+    padding: 10px;  
+    background: rgba(255,255,255,0.8);  
+    border-radius: 8px;  
+    transition: all 0.3s ease;  
+  }  
+
+  /* Effects when container is hovered */  
+  .container:hover .top-layer {  
+    /* For example: make text bigger, change color, underline */  
+    font-size: 20px;  
+    font-weight: bold;  
+    color: red;  
+    text-decoration: underline;  
+  }  
+
+  /* Optional: hover effect on the image itself */  
+  .container:hover .background-layer {  
+    transform: scale(1.05);  
+    transition: transform 0.3s ease;  
+  }  
+
+
+

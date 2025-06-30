@@ -1,0 +1,61 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="myScreen"></div>
+   <script>
+    //class NameOfClass{
+    //     constructor(parameter){
+    // intialize the object
+    //this.property = parameter;}
+    //     method(){
+    // code to execute
+    // }
+    // }
+    //let instance = new nameOfClass("value of parameter")//object
+    //instance.method() //call the method
+
+    class cake{
+        constructor(flavor){
+            this.flavorOfCake = flavor;
+
+        }
+        describe(){
+            console.log(`This cake is  ${this.flavorOfCake} flavored.`);
+        }
+    }
+
+    let chocolateCake = new cake("Chocolate"); //object creation
+    console.log(typeof(chocolateCake)); //object
+    chocolateCake.describe(); //calling the method
+    let vanillaCake = new cake("Vanilla");
+    vanillaCake.describe(); //calling the method
+
+
+    class Student{
+        constructor(fullname,password,email){
+            this.fullName = fullname;
+            this.password = password;
+            this.email = email;
+            this.isadmin = false; //default value
+        }
+        introduce(){
+            return `Hello, my name is ${this.fullName}. My email is ${this.email} and my password is ${this.password}.`;
+        }
+    }
+    let Student1 = new Student("Joy Wiliams", "password123", "joywilliams@gmail.com");
+    console.log(Student1.introduce());
+    document.getElementById('myScreen').innerHTML += Student1.introduce(); //displaying the output in the HTML element with id 'myScreen'
+    let Student2 = new Student("John Doe", "pass456", "johdoe@gmail.com",);
+    console.log(Student2.introduce());
+
+    let secondStudent = Student2.introduce(); //calling the method
+    document.getElementById('myScreen').innerHTML = secondStudent; //displaying the output in the HTML element with id 'myScreen'
+        
+    
+   </script> 
+</body>
+</html>

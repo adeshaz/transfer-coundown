@@ -1,0 +1,69 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h4>Countdown:<code id = "countNumber">90</code></h4>
+    <button id="startCountdown"onclick="startCountdown()">Start</button>
+    <button id="stopCountdown" onclick="stopCountdown()"style="display:none">Stop</button>
+    <button id="resetCountdown" onclick="resetCountdown()">Reset</button>
+
+    <script>
+        //setinterval(callbackfunction, time in milliseconds)
+        //clearInterval(id)
+        // let timer;
+        // function countdown() {
+        //     let countNumber = document.getElementById('countNumber');
+        //     countNumber.innerHTML --
+        //     if(countNumber.innerHTML ==0){
+        //         stopCountdown();
+        //         resetCountdown();
+        //     }
+        // }
+        // function startCountdown(){
+        //     timer = setInterval(countdown, 100); // 100 milliseconds = 0.1 seconds
+        //     document.getElementById('startCountdown').style.display ="none"; // Disable the start button
+        //     document.getElementById('stopCountdown').style.display ="inline-block"; // Enable the stop button
+        // }
+        // function stopCountdown(){
+        //     clearInterval(timer);
+        //     document.getElementById('startCountdown').style.display ="inline-block"; // Enable the start button
+        //     document.getElementById('stopCountdown').style.display ="none"; // Disable the stop button
+        // }
+        // function resetCountdown(){
+        //     countNumber.innerHTML = 90;
+        // }
+
+
+
+let timer;
+const startCountdown = () => {
+    timer = setInterval(() => {
+        let countNumber = document.getElementById('countNumber');
+        countNumber.innerHTML--;
+        if (countNumber.innerHTML ==0) {
+            stopCountdown();
+            resetCountdown();
+        }
+    }, 100); // 100 milliseconds = 0.1 seconds
+    document.getElementById('startCountdown').style.display = "none"; // Disable the start button
+    document.getElementById('stopCountdown').style.display = "inline-block"; // Enable the stop button
+}
+
+const stopCountdown = () => {
+    clearInterval(timer);
+    document.getElementById('stopCountdown').style.display = "none"; // Enable the start button
+    document.getElementById('startCountdown').style.display = "inline-block"; // Enable the start button
+}
+const resetCountdown = () => {
+    countNumber.innerHTML = 90;
+}
+
+
+
+
+    </script>
+</body>
+</html>

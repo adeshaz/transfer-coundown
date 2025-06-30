@@ -1,0 +1,149 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ab0e72;
+            color: #333333;
+            padding: 20px;
+        }
+        button {
+            margin: 5px;
+            padding: 10px 15px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        #myScreen, #myScreen2 {
+           flex-direction: row;
+            display: flex;
+            justify-content: space-evenly;
+            align-items:start;
+            flex-wrap: wrap;
+            gap: 5px;
+            column-gap: 60px;
+        }
+        .display{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        img {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 10px;
+
+        }
+        p {
+            margin: 0;
+            padding: 5px;
+            background-color: #096acb;
+            border-radius: 5px;
+            width: 200px;
+            text-align: center;
+        }
+        .clickme {
+            background-color: #28a745;
+        }
+        small {
+            color: #9bda13;
+            font-size: 0.9em;
+        }
+
+
+
+    </style>
+    <!-- what is api(APPLICATION programmING INTERFACE)?
+    it is a set of rules or instructions that allows 2(two) programmes to communicate with each other.
+    it defines how to request data and what format the response will be in.
+
+METHODS TO FETCH DATA FROM AN API:
+    1. GET: Used to retrieve data from a server.
+    2. POST: Used to send data to a server to create or update a resource.
+    3. PUT: Used to update an existing resource on the server.
+    4. DELETE: Used to delete a resource from the server.
+
+
+    WHAT IS API?
+    An API (Application Programming Interface) is a set of rules and protocols that 
+    allows different software applications to communicate with each other. 
+    It defines the methods and data formats that applications can use to request and exchange information.
+    APIs are used to enable the integration of different systems, allowing them to work together
+     and share data seamlessly. They can be used for various purposes, such as accessing web services, databases,
+      or other software components.
+    APIs can be categorized into different types, such as web APIs, library APIs, and operating system APIs.
+    Web APIs are commonly used to allow web applications to interact with external services, such as social media platforms,
+     payment gateways, or cloud services.
+     what is async?
+
+    Async (asynchronous) programming is a programming paradigm that allows tasks to run concurrently without blocking the main thread of execution.
+    In async programming, tasks can be initiated and executed independently, allowing other tasks to continue running while waiting for a response or completion of a task. -->
+<button class="clickme" onclick="clickMe()">Click me</button>
+<button class="display" onclick="displayProduct()">Display</button>
+<div id="myScreen"></div>
+<div id="myScreen2"></div>
+
+<script>
+    let url="https://jsonplaceholder.typicode.com/users";
+    const clickMe = async () => {
+        let response = await fetch(url);
+        console.log(response);
+
+        let users = await response.json();
+        console.log(users); //array of objects
+        console.log(users[0].name); //accessing the name of the first user
+        console.log(users[0].email); //accessing the email of the first user
+        for(let i = 0 ; i < users.length; i++){
+            document.getElementById('myScreen').innerHTML += `<p>${users[i].name} <p> </p> ${users[i].email}</p>`;
+        }
+    }
+
+// const displayProduct = async () => {
+//     let response = await fetch("https://fakestoreapi.com/products");
+//     console.log(response);
+
+//     let products = await response.json();
+//     console.log(products); //array of objects
+//     console.log(products[0].title); //accessing the title of the first product
+//     console.log(products[0].price); //accessing the price of the first product
+//     for(let i = 0 ; i < products.length; i++){
+//         document.getElementById('myScreen2').innerHTML += `<p>${products[i].title}</p>
+//         <img src="${products[i].image}" alt="${products[i].title}" style="width: 100px; height: 100px;">
+//         <small>$${products[i].price}</small>`;
+//     }
+// }
+
+ const displayProduct = () => {
+    fetch("https://fakestoreapi.com/products")
+    .then(response => response.json())  // Convert the response to JSON
+    .then(products =>{                  // Handle the JSON data      
+        products.forEach(product => {
+        document.getElementById('myScreen2').innerHTML += `<p>${product.title}</p>
+       <img src="${product.image}" alt="${product.title}" style="width: 100px; height: 100px;"><br>
+        <small>$${product.price}</small>`;
+    })
+ })
+}
+
+</script>
+
+</body>
+</html>

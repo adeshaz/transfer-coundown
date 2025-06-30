@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        /* #on_bulb{
+            display: none;
+        } */
+    </style>
+
+    <h1 id="title">LIGHT</h1>
+    <img src="./multimedia/12321081-light-bulb.jpg" alt="" height="200" id="on_bulb">
+    <img src="./multimedia/Light-bulb-1.jpg" alt="" height="200" id="off_bulb">
+    <br>
+    <button id="switch_bul" onclick="switch_bulb()"> switch</button>
+    <script>
+        let onBulb = document.getElementById('on_bulb')
+        let offBulb = document.getElementById('off_bulb')
+        let switchbul = document.getElementById('switch_bul')
+        onBulb.style.display = 'none';
+        function switch_bulb() {
+
+            if (onBulb.style.display == 'none') {
+                onBulb.style.display = 'block'
+                offBulb.style.display = 'none'
+                switchbul.innerHTML = "OFF"
+            } else {
+                onBulb.style.display = 'none'
+                offBulb.style.display = 'block'
+                switchbul.innerHTML = "ON"
+            }
+        }
+    </script>
+</body>
+
+</html>

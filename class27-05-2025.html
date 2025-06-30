@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        table{
+            border-collapse: collapse;
+            width: 100%;
+            margin: 10px 0;
+            font-size: 18px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            border: 2px solid blue;
+        }
+        td,th {
+            border: 1px solid black;
+            padding: 8px;
+        }
+    </style>
+    <label for="">columns</label>
+    <input type="text" id="columns">
+    <label for="">Rows</label>
+    <input type="text" id="rows">
+    <select name="" id="operators">
+        <option value="add">Addition</option>
+        <option value="subtract">Subtraction</option>
+        <option value="multiply">Multiplication</option>
+        <option value="divide">Division</option>
+    </select>
+    <button onclick="makeMeTable()">Make me a table</button>
+    <div id="myScreen"></div>
+    <table>
+        <!-- <th>name</th>
+        <th>age</th>
+        <th>class</th>
+        <th> School</th>
+        <tr>
+            <td>John</td>
+            <td>25</td>
+            <td>ss1</td>
+            <td>sqi</td>
+        </tr>
+        <tr>
+            <td>Jane</td>
+            <td>22</td>
+            <td>ss2</td>
+            <td>uniosun</td> -->
+    </table>
+    <script>
+        function makeMeTable(){
+            let columns = document.getElementById('columns').value;
+            let rows = document.getElementById('rows').value;
+            let operator = document.getElementById('operators').value;
+            let myScreen = document.getElementById('myScreen');
+
+            myScreen.innerHTML = ''; 
+
+            if(operator == "multiply"){
+                let htmlTable = '<table>'
+                    for(let i =1; i <= columns; i++){
+                        htmlTable += `<th>${i} Multiplication Table</th>`;
+                    }
+                    for(let a = 1; a <= rows; a++){
+                        htmlTable += '<tr>';
+                        for(let b = 1; b <= columns; b++){
+                            htmlTable += `<td>${b} * ${a} = ${b * a}</td>`;
+                        }
+                        htmlTable += '</tr>';
+                    }
+                  htmlTable +=  '</table>'
+                myScreen.innerHTML = htmlTable;
+        }
+        else if(operator == "add"){
+            let htmlTable = '<table>'
+                for(let i =1; i <= columns; i++){
+                    htmlTable += `<th>${i} Addition Table</th>`;
+                }
+                for(let a = 1; a <= rows; a++){
+                    htmlTable += '<tr>';
+                    for(let b = 1; b <= columns; b++){
+                        htmlTable += `<td>${b} + ${a} = ${b + a}</td>`;
+                    }
+                    htmlTable += '</tr>';
+                }
+              htmlTable +=  '</table>'
+            myScreen.innerHTML = htmlTable;
+        }
+        else if(operator == "subtract"){
+            let htmlTable = '<table>'
+                for(let i =1; i <= columns; i++){
+                    htmlTable += `<th>${i} Subtraction Table</th>`;
+                }
+                for(let a = 1; a <= rows; a++){
+                    htmlTable += '<tr>';
+                    for(let b = 1; b <= columns; b++){
+                        htmlTable += `<td>${b} - ${a} = ${b - a}</td>`;
+                    }
+                    htmlTable += '</tr>';
+                }
+              htmlTable +=  '</table>'
+            myScreen.innerHTML = htmlTable;
+        }
+        else if(operator == "divide"){
+            let htmlTable = '<table>'
+                for(let i =1; i <= columns; i++){
+                    htmlTable += `<th>${i} Division Table</th>`;
+                }
+                for(let a = 1; a <= rows; a++){
+                    htmlTable += '<tr>';
+                    for(let b = 1; b <= columns; b++){
+                        htmlTable += `<td>${b} / ${a} = ${(b / a) .toFixed(3)}</td>`;
+                    }
+                    htmlTable += '</tr>';
+                }
+              htmlTable +=  '</table>'
+            myScreen.innerHTML = htmlTable;
+        }
+    }
+    </script>
+</body>
+</html>

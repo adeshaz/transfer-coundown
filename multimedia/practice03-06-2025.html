@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container-fluid py-5">
+        <div class="col-8 shadow-sm m-auto p-3">
+            <h2 class="text-center text-decoration-underline">TODO APPLICATION</h2>
+            <div class=" alert alert-danger" role="alert" id="warningMsg" style="display: none;">Please enter a todo</div>
+            <input type="text" id="todo" class="form control w-100 mb-3" placeholder="Enter a Todo">
+            <button class="btn btn-primary w-100 mb-3" onclick="addTodo()">Add todo</button>
+            <button class="btn btn-danger w-100 mb-3" onclick="deleteTodo()">Delete All</button>
+            
+        </div>
+        <div class="container" id="myScreen"></div>
+    </div>
+   
+    <script>
+        let allTodos=[]
+        function addTodo(){
+            let todo = document.getElementById("todo").value ;
+            let warning = document.getElementById("warningMsg")
+            let myScreen = document.getElementById("myScreen");
+            if(!todo.trim()){
+                warning.style.display="block"
+            }
+            else{
+                warning.style.display="none"
+                allTodos.push(todo);
+                console.log(allTodos);
+                myScreen.innerHTML = ""; // Clear previous content
+                displayTodos();
+            }
+        }
+        function displayTodos(){
+            let htmlList = "<ol>"
+                for(let i =0; i < allTodos.length; i++){
+                    htmlList += `<li> ${allTodos[i]} </li>
+                      <button class="btn btn-info w-100 mb-3" onclick="editTodo(${i})">Edit Todo</button>
+                      <button class="btn btn-warning w-100 mb-3" onclick="deletedTodo(${i})">Delete Todo</button>`
+                }
+                htmlList +="</ol>"
+                myScreen.innerHTML = htmlList ;
+                document.getElementById("todo").value = ""; // Clear input field
+        }
+        function deleteTodo(){
+            let deleted = confirm('Are you sure you want to delete all todos? This action is irreversable');
+            if(deleted){
+                allTodos = []; // Clear all todos
+                // Note: This will remove all todos from the array
+                displayTodos();
+            }
+             else{
+                console.log("Deletion cancelled");
+            }
+
+        }
+        function editTodo(i){
+            let newTodo =prompt("Edit your todo", allTodos[i]); // Prompt user to edit the todo
+            if(newTodo !== null && newTodo.trim() !== ""){
+                allTodos.splice(i, 1 ,newTodo); // Update the todo at index i
+                // Note: The splice method is used here to replace the todo at index i with newTodo
+                // allTodos[i] = newtodo;
+                displayTodos(); // Refresh the displayed list
+            }
+            else {
+                console.log("Edit cancelled or empty input");
+            }
+
+        }
+        function deletedTodo(i) {
+            let deleted = confirm('Are you sure you want to delete all todos? This action is irreversable');
+            if (deleted) {
+                allTodos.splice(i, 1); // Remove specific todo by index
+                displayTodos(); // Refresh the displayed list
+        }
+            else {
+                console.log("Deletion cancelled");
+            }
+    }
+
+    </script>
+</body>
+</html>

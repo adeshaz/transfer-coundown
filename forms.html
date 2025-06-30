@@ -1,0 +1,43 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- class 19-05-2025 another steps/method to do the assignment of forms -->
+    <h1>Form</h1>
+    <p id="warning"></p>
+    <input type="text" placeholder="Fullname" id="fullname"><br>
+    <input type="email" placeholder="Email" id="email"><br>
+    <input type="password" placeholder="Password" id="password"><br>
+    <button onclick="submit()">Submit</button>
+    <div id="myScreen"></div>
+    <script>
+        function submit(){
+            let fullname = document.getElementById('fullname').value
+            let email = document.getElementById('email').value
+            let password = document.getElementById('password').value
+            let warning = document.getElementById("warning")
+            let myScreen = document.getElementById('myScreen')
+        
+
+            if(!fullname || !email  || !password){
+                warning.innerHTML = 'PLEASE FILL ALL THE FIELDS'
+                warning.style.color = 'red'
+                warning.style.fontSize = '20px'
+                warning.style.fontWeight = 'bold'
+                
+            }
+            else{
+                warning.innerHTML = ''
+                 console.log(fullname, email, password);
+                myScreen.innerHTML = `HEY ${fullname}. YOUR  email AND PASSWORD IS ${email} ${password} RESPECTIVELY `
+                 document.getElementById('fullname').value = ''
+              document.getElementById('email').value = ''
+               document.getElementById('password').value = ''
+            }
+        }
+    </script>
+</body>
+</html>

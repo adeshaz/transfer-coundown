@@ -1,0 +1,112 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div>
+    <label for="table">COLUM:</label>
+    <input type="number" id="number" placeholder=" Enter a number" style="height: 40px; width: 200px;">
+    <label for="table">Row:</label>
+    <input type="number" id="number2" placeholder=" Enter a number" style="height: 40px; width: 200px;">
+   <div class="evaluation">
+    <h3>EVALUATION:</h3>
+    <select name="" id="selection" style="height: 40px; width: 200px;">
+        <option id="add">ADDITION</option>
+        <option id="sub">SUBTRACTION</option>
+        <option id="mul">MULTIPLICATION</option>
+        <option id="div">DIVISION</option>
+    </select>
+</div>
+
+
+  
+    <button onclick="Submit()" style="height: 40px; width: 200px;"><b>SUBMIT</b> </button> <br>
+    <div id="myScreen"></div>
+</div>
+    <script>
+         let num = document.getElementById('number');
+      let numb = document.getElementById('number2');
+          let myScreen = document.getElementById('myScreen');
+          let Addition =document.getElementById('add')
+          let Subtraction =document.getElementById('sub')
+          let Multiplication =document.getElementById('mul')
+            let Division =document.getElementById('div')
+        let number = 1;
+        function Submit(){
+            for(let i =1; i <=num.value ; i++){
+            let table =document.getElementById('myScreen');
+            table.innerHTML += `${i} Multiplication table`
+            Multiplication.style.display = 'block';
+            for(let a=1; a<= numb.value; a++){
+                table.innerHTML += `<p> ${i} * ${a} = ${i * a} </p>`
+                Multiplication.style.display = 'block';
+            }
+                if(Multiplication.style.display = 'block'){
+                    Addition.style.display = 'none';
+                    Subtraction.style.display = 'none';
+                    Division.style.display = 'none';
+                }
+
+            }
+        }
+            for(let i =1; i <=num.value ; i++){
+            let table =document.getElementById('myScreen');
+            table.innerHTML += `${i}  Addition table`
+            Addition.style.display = 'block';
+            for(let a=1; a<= numb.value; a++){
+                table.innerHTML += `<p> ${i} + ${a} = ${i + a} </p>`
+                Addition.style.display = 'block';
+                if(Addition.style.display = 'block'){
+                    Multiplication.style.display = 'none';
+                    Subtraction.style.display = 'none';
+                    Division.style.display = 'none';
+
+            }
+            }
+            for(let i =1; i <=num.value ; i++){
+            let table =document.getElementById('myScreen');
+            table.innerHTML += `${i}  Division table`
+            Division.style.display = 'block';
+            for(let a=1; a<= numb.value; a++){
+                table.innerHTML += `<p> ${i} / ${a} = ${i / a} </p>`
+                Division.style.display = 'block';
+            }
+                if(Division.style.display = 'block'){
+                    Addition.style.display = 'none';
+                    Multiplication.style.display = 'none';
+                    Subtraction.style.display = 'none';
+
+            }
+            }
+            for(let i =1; i <=num.value ; i++){
+            let table =document.getElementById('myScreen');
+            table.innerHTML += `${i}  Subtraction table`
+            Subtraction.style.display = 'block';
+            for(let a=1; a<= numb.value; a++){
+                table.innerHTML += `<p> ${i} - ${a} = ${i - a} </p>`
+                Subtraction.style.display = 'block';
+            }
+                if(Subtraction.style.display = 'block'){
+                    Addition.style.display = 'none';
+                    Multiplication.style.display = 'none';
+                    Division.style.display = 'none';
+                }
+            }
+        }
+    
+        
+
+        
+        
+         
+
+
+      
+    
+
+    </script>
+</body>
+</html>

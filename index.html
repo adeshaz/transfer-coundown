@@ -1,0 +1,81 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <p id="demo"></p> -->
+    <p>Never call document write after the document has finished loading.
+        It will overwrite the whole document.</p>
+        <!-- <button type="button" onclick="document.write(5 + 6)">Try it</button> -->
+        <button onclick="window.print()">Print</button>
+        <p>JavaScript statements are separated by semicolons.</p>
+        <p id="demo"></p>
+        <p id="demo1"></p>
+        <p>JavaScript code blocks are written between { and }</p>
+
+<button type="button" onclick="myFunction()">Click Me!</button>
+
+<p id="demo1"></p>
+<p id="demo2"></p>
+   <script>
+        console.log('1+1-1')
+        alert('Hello, i love Allah')
+        confirm('Hello, i love Allah')
+        prompt('Hello, i love Allah')
+        Number
+        String
+        Boolean
+        Object
+        Array
+        null
+        undefined
+        // var, let, const
+        // var namee =22
+        // console.log( namee)
+
+        var bool = true
+        console.log(typeof bool)
+        var obj ={
+            age: 22,
+            gender: 'male'
+        }
+            console .log( typeof obj)
+        
+            // array
+            var arr= [22, 'pamilerin', true, {age:22, namee:'pamilerin' }, [1, 2, 3], null, undefined]
+
+            console.log(typeof arr)
+           
+            
+
+document.getElementById("demo").innerHTML = "<h2>Hello World</h2>";
+document.getElementById("demo").innerText = "Hello Worl";
+ document.write(45 + 10);
+// window.alert(5 + 6);
+// alert(5 + 6);
+// console.log(5 + 6);
+
+// let x, y, z;  // Statement 1
+// x = 6;        // Statement 2
+// y = 6;        // Statement 3
+// z = x + y;    // Statement 4
+
+// document.getElementById("demo").innerHTML =
+// "The value of z is " + z + ".";  
+let a, b, c;
+a = 4;
+b = 6;
+c = a + b;
+document.getElementById("demo1").innerHTML = c;
+document.getElementById("demo").innerHTML =
+"Hello Dolly!";
+function myFunction() {
+  document.getElementById("demo1").innerHTML = "Hello olly!";
+  document.getElementById("demo2").innerHTML = "How are you? !";}
+
+    </script>
+    <script src="index.js"></script>
+</body>
+</html>

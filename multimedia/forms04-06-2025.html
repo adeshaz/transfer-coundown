@@ -1,0 +1,82 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" placeholder="Fullname" id="fullname">
+    <input type="text" placeholder="school" id="school">
+    <button onclick="submitForm()">Submit</button>
+    <div id="myscreen"></div>
+    <script>
+        //non-parametarist function 
+        function submitForm() {
+            let fullname = document.getElementById('fullname').value;
+            let school = document.getElementById('school').value;
+            let myScreen = document.getElementById('myscreen');
+
+            console.log(fullname, school);
+            myScreen.innerHTML = `My name is ${fullname} and I study at ${school}.`;
+            document.getElementById('fullname').value = ''; // Clear the input field
+        }
+          //parametarist function
+        function introduce(name, school){
+            console.log(`My name is ${name} and I study at ${school}.`);
+        }
+        introduce('John Doe', 'ABC High School');
+        introduce('Jane Smith', 'XYZ University');
+        introduce('Alice Johnson', 'LMN College');
+        //return is a keyword that is used inside a function to send a value back to the place where the function was called. 
+       // it is used to end block of code in a function and return a value to the caller.
+        // It can be used to return a value from a function, allowing you to use that value later in your code.
+        // For example, if you have a function that calculates the sum of two numbers, you can use return to send the result back to the caller.
+        // Here's an example:
+
+        function add(a,b){
+            console.log(a + b); // This will log the sum of a and b to the console
+        }
+        add(5, 3); // This will log 8 to the console
+
+        function subtract(c,d){
+            console.log('Hello, this is a subtraction function');
+            return c-d // This will return the difference of c and d
+            console.log('Hello, this is a subtraction function'); // This line will not be executed because the return statement ends the function
+
+        }
+        console.log(subtract(5,3)) // Output: 2
+        console.log('Final answer'); // This line will be executed after the function call
+       
+       function car(name,model,year){
+            return `My car is a ${year} ${name} ${model} and is my favourite.`; // This will return a string describing the car
+        }
+        console.log(car('Toyota', 'Camry', 2020)); // Output: My car is a 2020 Toyota Camry and is my favourite.
+        console.log(car('Honda', 'Civic', '2019')); // Output: My car is a 2019 Honda Civic and is my favourite.
+       
+        function add(a, b) {
+            return a + b; // This will return the sum of a and b
+        }
+        let result = add(5, 3); // result will be 8
+        console.log(result); // Output: 8
+
+        //foreach() is a method in JavaScript that allows you to iterate over elements in an array or a collection.
+        //callback function is a function that is passed as an argument to another function and is executed 
+        // after the completion of that function.
+        let numbers = [ 4,2,9,6,1,8,5,0]; //value of numbers ,index of numbers and the array itself
+        console.log(numbers);
+        numbers.forEach(function(value,index,arrays){
+            console.log(`${value} is at the index of ${index}`);
+            console.log(arrays)
+        })
+      
+        let colors = ['red', 'blue', 'green', 'yellow'];
+        colors.forEach(function(color) {
+            console.log(color);                             //we only use the value of the array
+        });
+
+        for(let i =0 ;i < colors.length ; i++){
+            console.log(`${colors[i]}`)
+        }
+    </script>
+</body>
+</html>
